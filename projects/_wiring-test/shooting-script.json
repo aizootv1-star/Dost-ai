@@ -1,0 +1,162 @@
+{
+  "channel": "01-hindi-facts",
+  "niche": "documentary-scrapbook",
+  "title": "Wiring test — machli",
+  "topic": "machli ka sach",
+  "subject": "ye machli",
+  "hook": "Ruko! Ye machli paani ke bina zinda hai!",
+  "logline": "Pipeline wiring test.",
+  "centralQuestion": "Kya pipeline end-to-end chalta hai?",
+  "series": {
+    "name": "Sach File",
+    "episode": 1,
+    "precap": "TODO: agle episode ka tease"
+  },
+  "scriptScore": {
+    "hook": 80,
+    "retention": 80,
+    "cliffhanger": 75,
+    "payoff": 80,
+    "factCheck": 90,
+    "total": 81,
+    "threshold": 70,
+    "scoredBy": "wiring-test",
+    "notes": "Script department rubric se score bharo; total < threshold par build warn karega."
+  },
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "voice": {
+    "lang": "hi",
+    "file": "audio/voice.mp3"
+  },
+  "brand": {
+    "channelName": "Sach File",
+    "colors": {
+      "primary": "#14532D",
+      "accent": "#C62828",
+      "background": "#F3E9D2",
+      "text": "#1C1917"
+    },
+    "fonts": {
+      "display": "Anton",
+      "body": "Hind",
+      "caption": "Hind"
+    },
+    "captionStyle": {
+      "position": "bottom",
+      "highlightColor": "#C62828",
+      "wordsPerChunk": 3,
+      "case": "sentence",
+      "background": "rgba(243,233,210,0.92)",
+      "textColor": "#1C1917",
+      "notes": "Paper-tag caption bar; active word turns stamp-red and scales up slightly."
+    },
+    "headlineStyle": {
+      "font": "Anton",
+      "case": "uppercase",
+      "treatment": "Typewriter case-file headline on torn-paper strip, red rubber-stamp keyword (SACH / KHATRA / HAIRAN) rotated -4deg",
+      "alignment": "left"
+    },
+    "colorGrade": "contrast(1.08) saturate(1.12) sepia(0.18) brightness(1.02)",
+    "watermark": {
+      "text": "SACH FILE",
+      "position": "top-right",
+      "opacity": 0.55
+    },
+    "voice": {
+      "description": "Warm male documentary narrator, confident and curious, slight smile in voice; never shouty",
+      "lang": "hi-IN",
+      "speed": 1
+    }
+  },
+  "template": {
+    "description": "Case-file / scrapbook documentary (Lantana-style): taped photos, red string, stamps, evidence labels.",
+    "colorGrade": {
+      "cssFilter": "sepia(0.35) contrast(1.08) saturate(0.82) brightness(0.97)",
+      "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+    },
+    "captionStyle": {
+      "font": "Hind-Bold",
+      "size": 44,
+      "color": "#FFF7E0",
+      "bg": "rgba(20,14,8,0.72)",
+      "position": "bottom",
+      "animation": "word-highlight",
+      "highlight": "#FFC53D",
+      "stroke": "2px #1A1208"
+    },
+    "headlineStyle": {
+      "font": "ArchivoBlack-Regular",
+      "size": 72,
+      "color": "#FFF3D6",
+      "case": "upper",
+      "align": "left",
+      "effect": "stamp-in rotate(-2deg)"
+    },
+    "soundPalette": {
+      "bgm": "documentary-bed (low pulse, minor pad)",
+      "sfx": [
+        "paper-whoosh",
+        "stamp-thud",
+        "tick",
+        "riser"
+      ],
+      "duck_db": -12
+    },
+    "transition": "paper-tear / whip-pan 0.25s",
+    "palette": [
+      "#1A1208",
+      "#E8DCC0",
+      "#C0392B",
+      "#FFC53D"
+    ],
+    "sceneRecipe": [
+      "0-2s hook: mystery photo + red stamp 'CASE FILE'",
+      "Evidence scenes: photo card taped, label + stat chip, slow zoom 1.0->1.12",
+      "Twist scene: stamp flips / red circle draw-on",
+      "Punchline: all cards pin-board wide, verdict stamp"
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "narration": "रुको! ये मछली पानी के बिना भी ज़िंदा रहती है!",
+      "caption": "Ruko! Ye machli paani ke bina bhi zinda rehti hai!",
+      "shot": "Climbing perch on wet mud, close-up",
+      "visualType": "ai-image",
+      "image": "assets/scene1.webp",
+      "headline": "PAANI KE BINA?!",
+      "label": "CASE FILE 01",
+      "stamp": "SACH?",
+      "sfx": [
+        "whoosh",
+        "thud"
+      ],
+      "musicCue": "bed in",
+      "transition": "cut",
+      "zoom": "in",
+      "durationHint": 3
+    },
+    {
+      "n": 2,
+      "narration": "पेड़ नहीं, ज़मीन की चैंपियन है ये!",
+      "caption": "Ped nahi, zameen ki champion hai ye!",
+      "shot": "Fish splashes into new pond",
+      "visualType": "ai-image",
+      "image": "assets/scene1.webp",
+      "headline": "ZAMEEN KI CHAMPION!",
+      "stamp": "SACH",
+      "sfx": [
+        "splash",
+        "ding"
+      ],
+      "musicCue": "bed resolves",
+      "transition": "cut",
+      "zoom": "out",
+      "durationHint": 2.5
+    }
+  ]
+}

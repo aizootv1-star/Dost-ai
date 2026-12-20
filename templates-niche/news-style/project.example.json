@@ -1,0 +1,84 @@
+{
+  "title": "Breaking: Monsoon 10 Din Pehle Aa Gaya!",
+  "niche": "news-style",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "BREAKING NEWS",
+      "sub": "Monsoon samay se 10 din pehle",
+      "label": "LIVE",
+      "stat": "IMD report",
+      "stamp": "BREAKING",
+      "zoom": 1.04
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Facts scene: 3 bullet lower-thirds",
+      "label": "LIVE",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Map/stat full-screen",
+      "label": "",
+      "stat": "IMD report",
+      "stamp": "BREAKING",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "'Aage kya' + ticker loop",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "10 din pehle baarish — kisaanon ke liye khushkhabri ya khatra?"
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "Monsoon samay se 10 din pehle"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "sting"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

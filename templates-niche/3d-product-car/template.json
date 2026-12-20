@@ -1,0 +1,65 @@
+{
+  "niche": "3d-product-car",
+  "description": "Three.js GLB car/product showcase: turntable, spec HUD, studio lighting.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.06) saturate(1.12) brightness(1.02)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Poppins-SemiBold",
+    "size": 40,
+    "color": "#FFFFFF",
+    "bg": "rgba(8,12,20,0.55)",
+    "position": "bottom",
+    "animation": "slide-up",
+    "highlight": "#35D0FF",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "Anton-Regular",
+    "size": 88,
+    "color": "#FFFFFF",
+    "case": "upper",
+    "align": "left",
+    "effect": "speed-lines slide-in"
+  },
+  "fonts": [
+    "Anton-Regular",
+    "Poppins-SemiBold",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/Anton-Regular.ttf",
+    "assets/fonts/Poppins-SemiBold.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "phonk / electronic drive beat 120bpm",
+    "sfx": [
+      "engine-rev",
+      "whoosh",
+      "ding",
+      "tick"
+    ],
+    "duck_db": -10
+  },
+  "transition": "whip-pan + speed ramp 0.2s",
+  "palette": [
+    "#08101C",
+    "#35D0FF",
+    "#FF5A1F",
+    "#FFFFFF"
+  ],
+  "sceneRecipe": [
+    "0-2s hero 3/4 front, headlights on, rev SFX",
+    "Orbit + spec chips pop (power, 0-100, price)",
+    "Detail close-ups: wheel, light, interior",
+    "Final wide + price stamp + CTA"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Duniya Ke 5 Sabse Ajeeb Ped — #1 Shocking Hai",
+  "niche": "listicle-countdown",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "#5",
+      "sub": "Ped jo chalta hai",
+      "label": "TOP 5",
+      "stat": "",
+      "stamp": "SHOCK",
+      "zoom": 1.12
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "5->2 fast, har item 6-8s, rank slam",
+      "label": "TOP 5",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Fake-out pause before #1",
+      "label": "",
+      "stat": "",
+      "stamp": "SHOCK",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "#1 reveal + comment prompt",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "Number 1 wala ped chal sakta hai — yakeen nahi hoga!"
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "Ped jo chalta hai"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "slam-thud"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

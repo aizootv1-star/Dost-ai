@@ -1,0 +1,84 @@
+{
+  "title": "Chai Wala Jo IAS Ban Gaya — Asli Kahani",
+  "niche": "story-motivational",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "Haar Mat Maan",
+      "sub": "Subah 4 baje ki chai, raat 2 baje ki padhai",
+      "label": "KAHANI",
+      "stat": "3rd attempt",
+      "stamp": "",
+      "zoom": 1.1
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Struggle scenes, desaturate slightly",
+      "label": "KAHANI",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Turning point: grade warms, music swells",
+      "label": "",
+      "stat": "3rd attempt",
+      "stamp": "",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "Last line = shareable quote card",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "Log haste the — aaj wahi log salaam karte hain."
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "Subah 4 baje ki chai, raat 2 baje ki padhai"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "sparkle"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

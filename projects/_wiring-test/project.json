@@ -1,0 +1,132 @@
+{
+  "title": "Wiring test — machli",
+  "niche": "documentary-scrapbook",
+  "channel": "01-hindi-facts",
+  "topic": "machli ka sach",
+  "subject": "ye machli",
+  "hook": "Ruko! Ye machli paani ke bina zinda hai!",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 6.74,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.532,
+      "image": "assets/scene1.webp",
+      "headline": "PAANI KE BINA?!",
+      "label": "CASE FILE 01",
+      "stamp": "SACH?",
+      "zoom": "in"
+    },
+    {
+      "start": 3.532,
+      "end": 6.74,
+      "image": "assets/scene1.webp",
+      "headline": "ZAMEEN KI CHAMPION!",
+      "stamp": "SACH",
+      "zoom": "out"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 1.545,
+      "text": "Ruko! Ye machli paani"
+    },
+    {
+      "start": 1.545,
+      "end": 2.796,
+      "text": "ke bina bhi zinda"
+    },
+    {
+      "start": 2.796,
+      "end": 3.532,
+      "text": "rehti hai!"
+    },
+    {
+      "start": 3.532,
+      "end": 5.002,
+      "text": "Ped nahi, zameen ki"
+    },
+    {
+      "start": 5.002,
+      "end": 6.24,
+      "text": "champion hai ye!"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.mp3",
+    "bgm": "audio/documentary-bed-35s.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "whoosh"
+      },
+      {
+        "t": 0.1,
+        "type": "thud"
+      },
+      {
+        "t": 3.632,
+        "type": "splash"
+      },
+      {
+        "t": 3.632,
+        "type": "ding"
+      }
+    ]
+  },
+  "brand": {
+    "colors": {
+      "primary": "#14532D",
+      "accent": "#C62828",
+      "background": "#F3E9D2",
+      "text": "#1C1917"
+    },
+    "captionStyle": {
+      "position": "bottom",
+      "highlightColor": "#C62828",
+      "wordsPerChunk": 3,
+      "case": "sentence",
+      "background": "rgba(243,233,210,0.92)",
+      "textColor": "#1C1917",
+      "notes": "Paper-tag caption bar; active word turns stamp-red and scales up slightly."
+    },
+    "fonts": {
+      "display": "Anton",
+      "body": "Hind",
+      "caption": "Hind"
+    },
+    "watermark": {
+      "text": "SACH FILE",
+      "position": "top-right",
+      "opacity": 0.55
+    }
+  },
+  "colorGrade": "sepia(0.35) contrast(1.08) saturate(0.82) brightness(0.97)",
+  "captionStyle": {
+    "font": "Hind-Bold",
+    "size": 44,
+    "color": "#FFF7E0",
+    "bg": "rgba(20,14,8,0.72)",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#FFC53D",
+    "stroke": "2px #1A1208"
+  },
+  "headlineStyle": {
+    "font": "ArchivoBlack-Regular",
+    "size": 72,
+    "color": "#FFF3D6",
+    "case": "upper",
+    "align": "left",
+    "effect": "stamp-in rotate(-2deg)"
+  },
+  "series": {
+    "name": "Sach File",
+    "episode": 1,
+    "precap": "TODO: agle episode ka tease"
+  },
+  "centralQuestion": "Kya pipeline end-to-end chalta hai?"
+}

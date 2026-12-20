@@ -1,0 +1,142 @@
+{
+  "slug": "03-3d-explainer",
+  "channelName": {
+    "options": [
+      "Samjho 3D Mein",
+      "Kaise Kaam Karta Hai",
+      "3D Samjhao"
+    ],
+    "recommended": "Samjho 3D Mein",
+    "why": "Promises the format in the name; 'samjho' is the exact Hindi search intent for explainers."
+  },
+  "handleOptions": [
+    "@Samjho3DMein",
+    "@Samjho3D",
+    "@KaiseKaamKartaHai3D"
+  ],
+  "niche": "3D explainer Shorts — cars, tech and science explained with Three.js/GLB scenes, cutaways and HUD labels",
+  "audience": "Hindi viewers 18-40, car/tech curious, students and DIY learners; saves and shares to friends/family",
+  "language": {
+    "voiceover": "Hindi with English technical terms kept (hazard light, engine, sensor)",
+    "captions": "Roman Hinglish + English terms",
+    "titles": "Hinglish question + 3D keyword"
+  },
+  "colors": {
+    "primary": "#0F2B5B",
+    "accent": "#22D3EE",
+    "background": "#081426",
+    "text": "#E0F2FE"
+  },
+  "fonts": {
+    "display": "Poppins",
+    "body": "Poppins",
+    "caption": "Poppins"
+  },
+  "captionStyle": {
+    "position": "bottom",
+    "highlightColor": "#22D3EE",
+    "wordsPerChunk": 3,
+    "case": "sentence",
+    "background": "rgba(8,20,38,0.78)",
+    "textColor": "#E0F2FE",
+    "notes": "HUD-style caption pill with cyan active word; technical terms stay in English."
+  },
+  "headlineStyle": {
+    "font": "Poppins",
+    "case": "sentence",
+    "treatment": "Clean HUD headline top-left with cyan underline bar and small label chip (CAR / TECH / SCIENCE)",
+    "alignment": "left"
+  },
+  "colorGrade": "contrast(1.1) saturate(1.08) brightness(1.03)",
+  "voice": {
+    "description": "Friendly teacher male voice, clear and energetic, pauses before the reveal",
+    "lang": "hi-IN",
+    "speed": 1.02
+  },
+  "introSting": {
+    "durationSec": 1.0,
+    "description": "Wireframe object assembles into solid 3D, cyan HUD ring locks on, channel name types in",
+    "sfxCue": "sparkle + tick (assets/sfx/sparkle.wav, tick.wav)"
+  },
+  "outro": {
+    "durationSec": 2,
+    "description": "Object rotates once, HUD chip: 'Samajh aaya?' + next-topic tease",
+    "cta": "Roz ek cheez 3D mein samjho — subscribe karo"
+  },
+  "watermark": {
+    "text": "SAMJHO 3D MEIN",
+    "position": "top-right",
+    "opacity": 0.5
+  },
+  "thumbnailFormula": {
+    "layout": "Hero 3D object three-quarter view on navy, one part highlighted/glowing cyan with arrow, headline left",
+    "textRule": "Max 4 words, question form ('HAZARD LIGHT KYUN?')",
+    "colors": "Navy #0F2B5B, cyan #22D3EE, white/ice text",
+    "variants": [
+      "A: Whole object + glowing part + arrow",
+      "B: Cutaway/X-ray half view",
+      "C: Object + big number/stat chip"
+    ]
+  },
+  "titleFormula": [
+    {
+      "pattern": "{topic} kaise kaam karta hai? 3D mein samjho",
+      "example": "Hazard light kaise kaam karta hai? 3D mein samjho"
+    },
+    {
+      "pattern": "{subject} ke andar kya hota hai? 👀",
+      "example": "Engine ke andar kya hota hai? 👀"
+    },
+    {
+      "pattern": "{topic}: {number} second mein pura sach",
+      "example": "ABS braking: 45 second mein pura sach"
+    }
+  ],
+  "descriptionTemplate": "{hook}\n\n{title}\n3D model ke saath step-by-step samjhaya gaya hai — bina boring lecture ke.\n\n⚙️ Models/assets: CC0/licensed only, license log project ke saath rakha gaya hai.\n🤖 AI-assisted hisso par jahan zaroori ho YouTube AI disclosure ON hai.\n\nRoz ek cheez samjho: {channelName}\n\n{hashtags}",
+  "hashtagSet": [
+    "#Samjho3DMein",
+    "#3DExplainer",
+    "#KaiseKaamKartaHai",
+    "#TechInHindi",
+    "#CarFacts",
+    "#Shorts",
+    "#ScienceInHindi"
+  ],
+  "pinnedCommentStyle": {
+    "style": "Quiz question with answer hidden in replies; invite next-topic requests",
+    "template": "Quiz: {question} 👇 Jawab comment karo, sahi jawab kal pin hoga. Agla topic bhi batao!",
+    "example": "Quiz: hazard light kab ON karna chahiye? 👇"
+  },
+  "postingCadence": {
+    "launch": "2-3 Shorts/week (3D scene build is the bottleneck, no GPU)",
+    "steadyState": "Alternate days; reuse rigged scenes/GLB library to speed up",
+    "longForm": "Weekly 3-5 min deep-dive stitching related Shorts with fresh narration"
+  },
+  "doNotDo": [
+    "Original script, original voiceover and original edit on every video — no reused-content uploads",
+    "Turn ON YouTube's AI disclosure / altered-content label whenever AI generated or materially altered visuals, voice or scenes",
+    "CC0 or properly licensed assets only; log every asset + licence in the project license log before upload",
+    "Never repost the same video (or a near-identical cut) across channels — each channel gets its own script, voice and edit",
+    "Fact-check every claim against at least one credible source; no invented viral facts, fake quotes or fake news framing",
+    "No copyrighted music, film/TV clips, book text or other creators' footage without a licence",
+    "No misleading thumbnail/title that the video does not actually deliver (clickbait that lies = retention + policy risk)",
+    "Jaggu approves every upload pack before anything is uploaded; manual upload first, no auto-upload",
+    "No unsafe driving/DIY instruction presented as advice; add 'manual/expert dekho' where safety-relevant",
+    "No brand logos/trademarks as hero elements; generic models only",
+    "Accuracy over speed: verify mechanism before animating it"
+  ],
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "platform": "YouTube Shorts (primary)"
+  },
+  "policy": {
+    "originalContentOnly": true,
+    "aiDisclosureRequiredWhenApplicable": true,
+    "assets": "CC0/licensed only",
+    "crossChannelRepost": false,
+    "approvalGate": "Jaggu approves before upload"
+  }
+}

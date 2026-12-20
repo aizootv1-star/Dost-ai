@@ -1,0 +1,65 @@
+{
+  "niche": "listicle-countdown",
+  "description": "Top-5 / countdown listicle: rank numbers huge, fast cuts, retention loop.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.1) saturate(1.18) brightness(1.01)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Poppins-Bold",
+    "size": 44,
+    "color": "#FFFFFF",
+    "bg": "rgba(88,28,135,0.78)",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#F0ABFC",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "Anton-Regular",
+    "size": 110,
+    "color": "#F0ABFC",
+    "case": "upper",
+    "align": "left",
+    "effect": "rank number slam + shake"
+  },
+  "fonts": [
+    "Anton-Regular",
+    "Poppins-Bold",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/Anton-Regular.ttf",
+    "assets/fonts/Poppins-Bold.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "energetic beat, riser before #1",
+    "sfx": [
+      "slam-thud",
+      "whoosh",
+      "ding",
+      "riser"
+    ],
+    "duck_db": -10
+  },
+  "transition": "slam-cut 0.15s",
+  "palette": [
+    "#2E1065",
+    "#F0ABFC",
+    "#FFFFFF",
+    "#FACC15"
+  ],
+  "sceneRecipe": [
+    "0-2s 'Number 1 dekh ke shock lagoge' + #5 tease",
+    "5->2 fast, har item 6-8s, rank slam",
+    "Fake-out pause before #1",
+    "#1 reveal + comment prompt"
+  ]
+}

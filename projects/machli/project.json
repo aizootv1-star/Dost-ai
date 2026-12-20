@@ -1,0 +1,288 @@
+{
+  "title": "Ped Par Chadhne Wali Machli? Sach Ya Afwah!",
+  "niche": "documentary-scrapbook",
+  "channel": "01-hindi-facts",
+  "topic": "Climbing perch (Anabas testudineus) — Koi/Kawai",
+  "subject": "Ped par chadhne wali machli",
+  "hook": "Ye machli paani chhodkar bhaag jaati hai — nami rahe to 6 din marti nahi!",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 33.54,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.192,
+      "image": "assets/scene1.jpg",
+      "headline": "PAANI CHHODKAR?!",
+      "sub": "Ajeeb Jeev · Ep 1",
+      "stamp": "6 DIN",
+      "zoom": "in"
+    },
+    {
+      "start": 5.192,
+      "end": 8.496,
+      "image": "assets/scene2.jpg",
+      "headline": "YE HAI KOI",
+      "sub": "Climbing Perch",
+      "label": "Koi / Kawai",
+      "zoom": "in"
+    },
+    {
+      "start": 8.496,
+      "end": 12.862,
+      "image": "assets/scene3.jpg",
+      "headline": "HAWA SE SAANS!",
+      "sub": "Labyrinth ang",
+      "label": "Galphadon ke upar",
+      "zoom": "in"
+    },
+    {
+      "start": 12.862,
+      "end": 15.222,
+      "image": "assets/scene4.jpg",
+      "headline": "BINA PAIRON KE?",
+      "zoom": "in"
+    },
+    {
+      "start": 15.222,
+      "end": 21.594,
+      "image": "assets/scene5.jpg",
+      "headline": "RENGKAR DUSRA TALAAB",
+      "sub": "*sirf nami rahe to",
+      "zoom": "pan-right"
+    },
+    {
+      "start": 21.594,
+      "end": 26.55,
+      "image": "assets/scene6.jpg",
+      "headline": "PED PAR CHADHNA?",
+      "sub": "1791 ki kahaani · saboot nahi",
+      "stamp": "Afwah?",
+      "zoom": "out"
+    },
+    {
+      "start": 26.55,
+      "end": 31.388,
+      "image": "assets/scene7.jpg",
+      "headline": "ZAMEEN KI CHAMPION!",
+      "zoom": "out"
+    },
+    {
+      "start": 31.388,
+      "end": 33.54,
+      "image": "assets/scene8.jpg",
+      "headline": "KAL EK AUR SACH",
+      "sub": "Ajeeb Jeev · Ep 2 · Follow kar lo",
+      "stamp": "EP 2",
+      "zoom": "in"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 1.501,
+      "text": "Ye machli paani chhodkar"
+    },
+    {
+      "start": 1.501,
+      "end": 2.565,
+      "text": "bhaag jaati hai —"
+    },
+    {
+      "start": 2.565,
+      "end": 3.628,
+      "text": "aur nami rahe, to"
+    },
+    {
+      "start": 3.628,
+      "end": 5.192,
+      "text": "chhah din tak marti nahi!"
+    },
+    {
+      "start": 5.192,
+      "end": 6.717,
+      "text": "Kaise? Ye hai Koi,"
+    },
+    {
+      "start": 6.717,
+      "end": 8.496,
+      "text": "yaani Climbing Perch."
+    },
+    {
+      "start": 8.496,
+      "end": 9.931,
+      "text": "Galphadon ke upar chhipa"
+    },
+    {
+      "start": 9.931,
+      "end": 11.187,
+      "text": "labyrinth ang hawa se"
+    },
+    {
+      "start": 11.187,
+      "end": 12.862,
+      "text": "seedhe oxygen kheenchta hai."
+    },
+    {
+      "start": 12.862,
+      "end": 14.566,
+      "text": "Lekin bhaagegi kaise, bina"
+    },
+    {
+      "start": 14.566,
+      "end": 15.222,
+      "text": "pairon ke?"
+    },
+    {
+      "start": 15.222,
+      "end": 17.489,
+      "text": "Kaantedar galphada-dhakkan, pankh aur"
+    },
+    {
+      "start": 17.489,
+      "end": 18.714,
+      "text": "poonchh se rengkar —"
+    },
+    {
+      "start": 18.714,
+      "end": 20.185,
+      "text": "talaab sookhe ya baarish"
+    },
+    {
+      "start": 20.185,
+      "end": 21.594,
+      "text": "aaye, dusre talaab tak!"
+    },
+    {
+      "start": 21.594,
+      "end": 23.073,
+      "text": "Aur ped par chadhna?"
+    },
+    {
+      "start": 23.073,
+      "end": 24.701,
+      "text": "Satrah sau ikyaanve ki"
+    },
+    {
+      "start": 24.701,
+      "end": 26.55,
+      "text": "kahaani hai, saboot nahi."
+    },
+    {
+      "start": 26.55,
+      "end": 27.708,
+      "text": "Ped nahi — zameen"
+    },
+    {
+      "start": 27.708,
+      "end": 29.139,
+      "text": "ki champion hai ye..."
+    },
+    {
+      "start": 29.139,
+      "end": 30.707,
+      "text": "jo paani chhodkar bhaag"
+    },
+    {
+      "start": 30.707,
+      "end": 31.388,
+      "text": "jaati hai!"
+    },
+    {
+      "start": 31.388,
+      "end": 33.04,
+      "text": "Kal, ek aur sach!"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.mp3",
+    "bgm": "audio/documentary-bed-35s.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "thud"
+      },
+      {
+        "t": 5.292,
+        "type": "splash"
+      },
+      {
+        "t": 8.596,
+        "type": "sparkle"
+      },
+      {
+        "t": 12.962,
+        "type": "pop"
+      },
+      {
+        "t": 15.322,
+        "type": "whoosh"
+      },
+      {
+        "t": 21.694,
+        "type": "thud"
+      },
+      {
+        "t": 26.65,
+        "type": "ding"
+      },
+      {
+        "t": 31.488,
+        "type": "thud"
+      }
+    ]
+  },
+  "brand": {
+    "colors": {
+      "primary": "#14532D",
+      "accent": "#C62828",
+      "background": "#F3E9D2",
+      "text": "#1C1917"
+    },
+    "captionStyle": {
+      "position": "bottom",
+      "highlightColor": "#C62828",
+      "wordsPerChunk": 3,
+      "case": "sentence",
+      "background": "rgba(243,233,210,0.92)",
+      "textColor": "#1C1917",
+      "notes": "Paper-tag caption bar; active word turns stamp-red and scales up slightly."
+    },
+    "fonts": {
+      "display": "Anton",
+      "body": "Hind",
+      "caption": "Hind"
+    },
+    "watermark": {
+      "text": "SACH FILE",
+      "position": "top-right",
+      "opacity": 0.55
+    }
+  },
+  "colorGrade": "sepia(0.35) contrast(1.08) saturate(0.82) brightness(0.97)",
+  "captionStyle": {
+    "font": "Hind-Bold",
+    "size": 44,
+    "color": "#FFF7E0",
+    "bg": "rgba(20,14,8,0.72)",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#FFC53D",
+    "stroke": "2px #1A1208"
+  },
+  "headlineStyle": {
+    "font": "ArchivoBlack-Regular",
+    "size": 72,
+    "color": "#FFF3D6",
+    "case": "upper",
+    "align": "left",
+    "effect": "stamp-in rotate(-2deg)"
+  },
+  "series": {
+    "name": "Ajeeb Jeev",
+    "episode": 1,
+    "precap": "Kal: wo jeev jo katne par bhi nahi marta?"
+  },
+  "centralQuestion": "Machli zameen par kyun hai?"
+}

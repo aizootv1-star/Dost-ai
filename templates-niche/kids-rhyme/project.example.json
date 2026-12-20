@@ -1,0 +1,84 @@
+{
+  "title": "Aalu Kachalu Beta Kahan Gaye — Hindi Rhyme",
+  "niche": "kids-rhyme",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "AALU KACHALU",
+      "sub": "Beta kahan gaye?",
+      "label": "RHYME",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Har line: bada shabd + tasveer pop",
+      "label": "RHYME",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Repeat chorus with karaoke highlight",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "Bye-bye wave + subscribe star",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "Aalu kachalu beta kahan gaye? Bandar ki jhopdi mein so rahe!"
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "Beta kahan gaye?"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "pop"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

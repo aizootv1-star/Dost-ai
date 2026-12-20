@@ -1,0 +1,14 @@
+{
+  "headline": "PAANI CHHODKAR?!",
+  "sub": "Ajeeb Jeev · Ep 1",
+  "stamp": "6 DIN",
+  "title": "Ped Par Chadhne Wali Machli? Sach Ya Afwah!",
+  "accent": "#FFC53D",
+  "bgImage": "/home/hatch/workspace/studio/projects/machli/assets/scene1.jpg",
+  "fonts": {
+    "display": "/home/hatch/workspace/studio/assets/fonts/ArchivoBlack-Regular.ttf",
+    "anton": "/home/hatch/workspace/studio/assets/fonts/Anton-Regular.ttf",
+    "hindi": "/home/hatch/workspace/studio/assets/fonts/Hind-Bold.ttf"
+  },
+  "outDir": "/home/hatch/workspace/studio/projects/machli/pack/thumbnails"
+}

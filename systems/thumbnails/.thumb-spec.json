@@ -1,0 +1,14 @@
+{
+  "headline": "CASE FILE: LANTANA",
+  "sub": "Ek ped, pura jungle gayab",
+  "stamp": "DANGER",
+  "title": "Ye Ped Pure Gaon Ko Kha Gaya — Lantana Case File",
+  "accent": "#FFC53D",
+  "bgImage": null,
+  "fonts": {
+    "display": "/home/hatch/workspace/studio/assets/fonts/ArchivoBlack-Regular.ttf",
+    "anton": "/home/hatch/workspace/studio/assets/fonts/Anton-Regular.ttf",
+    "hindi": "/home/hatch/workspace/studio/assets/fonts/Hind-Bold.ttf"
+  },
+  "outDir": "/home/hatch/workspace/studio/systems/thumbnails"
+}

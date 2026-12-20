@@ -1,0 +1,60 @@
+{
+  "niche": "story-motivational",
+  "description": "Motivational kahani: warm grade, slow zooms, emotional Hindi voice front and centre.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "sepia(0.18) contrast(1.04) saturate(1.1) brightness(1.02)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Hind-Bold",
+    "size": 46,
+    "color": "#FFFFFF",
+    "bg": "rgba(60,30,5,0.55)",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#FFB020",
+    "stroke": "1px rgba(0,0,0,.4)"
+  },
+  "headlineStyle": {
+    "font": "Hind-Bold",
+    "size": 66,
+    "color": "#FFF7E6",
+    "case": "title",
+    "align": "center",
+    "effect": "soft fade-up"
+  },
+  "fonts": [
+    "Hind-Bold",
+    "TiroDevanagariHindi-Regular"
+  ],
+  "fontFiles": [
+    "assets/fonts/Hind-Bold.ttf",
+    "assets/fonts/TiroDevanagariHindi-Regular.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "emotional piano + strings swell at twist",
+    "sfx": [
+      "sparkle",
+      "soft-whoosh"
+    ],
+    "duck_db": -8
+  },
+  "transition": "cross-dissolve 0.6s",
+  "palette": [
+    "#2A1503",
+    "#FFB020",
+    "#FFF7E6"
+  ],
+  "sceneRecipe": [
+    "0-2s emotional hook line, face/hands close-up",
+    "Struggle scenes, desaturate slightly",
+    "Turning point: grade warms, music swells",
+    "Last line = shareable quote card"
+  ]
+}

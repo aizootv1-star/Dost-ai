@@ -1,0 +1,65 @@
+{
+  "niche": "documentary-scrapbook",
+  "description": "Case-file / scrapbook documentary (Lantana-style): taped photos, red string, stamps, evidence labels.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "sepia(0.35) contrast(1.08) saturate(0.82) brightness(0.97)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Hind-Bold",
+    "size": 44,
+    "color": "#FFF7E0",
+    "bg": "rgba(20,14,8,0.72)",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#FFC53D",
+    "stroke": "2px #1A1208"
+  },
+  "headlineStyle": {
+    "font": "ArchivoBlack-Regular",
+    "size": 72,
+    "color": "#FFF3D6",
+    "case": "upper",
+    "align": "left",
+    "effect": "stamp-in rotate(-2deg)"
+  },
+  "fonts": [
+    "ArchivoBlack-Regular",
+    "Hind-Bold",
+    "TiroDevanagariHindi-Regular"
+  ],
+  "fontFiles": [
+    "assets/fonts/ArchivoBlack-Regular.ttf",
+    "assets/fonts/Hind-Bold.ttf",
+    "assets/fonts/TiroDevanagariHindi-Regular.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "documentary-bed (low pulse, minor pad)",
+    "sfx": [
+      "paper-whoosh",
+      "stamp-thud",
+      "tick",
+      "riser"
+    ],
+    "duck_db": -12
+  },
+  "transition": "paper-tear / whip-pan 0.25s",
+  "palette": [
+    "#1A1208",
+    "#E8DCC0",
+    "#C0392B",
+    "#FFC53D"
+  ],
+  "sceneRecipe": [
+    "0-2s hook: mystery photo + red stamp 'CASE FILE'",
+    "Evidence scenes: photo card taped, label + stat chip, slow zoom 1.0->1.12",
+    "Twist scene: stamp flips / red circle draw-on",
+    "Punchline: all cards pin-board wide, verdict stamp"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "slug": "04-story-motivational",
+  "channelName": {
+    "options": [
+      "Ek Kahani Roz",
+      "Hausla Kahani",
+      "Roz Ek Seekh"
+    ],
+    "recommended": "Ek Kahani Roz",
+    "why": "A daily promise in the name itself; warm, memorable, sets posting expectation."
+  },
+  "handleOptions": [
+    "@EkKahaniRoz",
+    "@EkKahaniRozHindi",
+    "@HauslaKahani"
+  ],
+  "niche": "Original Hindi short motivational stories — 45-60s cinematic narration, one seekh (lesson) per story",
+  "audience": "Hindi viewers 20-50, evening/night watchers, WhatsApp-forward and family-share behaviour",
+  "language": {
+    "voiceover": "Hindi, soft storytelling register",
+    "captions": "Roman Hinglish, slow chunks (Devanagari headline accents)",
+    "titles": "Hindi emotional hook"
+  },
+  "colors": {
+    "primary": "#7C2D12",
+    "accent": "#F59E0B",
+    "background": "#FFF7E6",
+    "text": "#292524"
+  },
+  "fonts": {
+    "display": "Tiro Devanagari Hindi",
+    "body": "Hind",
+    "caption": "Hind"
+  },
+  "captionStyle": {
+    "position": "bottom",
+    "highlightColor": "#B45309",
+    "wordsPerChunk": 3,
+    "case": "sentence",
+    "background": "rgba(41,37,36,0.55)",
+    "textColor": "#FFF7E6",
+    "notes": "Warm translucent caption, slower chunks, no shouting highlights; let pauses breathe."
+  },
+  "headlineStyle": {
+    "font": "Tiro Devanagari Hindi",
+    "case": "sentence",
+    "treatment": "Soft serif headline over warm gradient, thin gold rule, gentle fade — book-cover feel",
+    "alignment": "center"
+  },
+  "colorGrade": "contrast(1.05) saturate(1.1) sepia(0.22) brightness(1.04)",
+  "voice": {
+    "description": "Warm, mature storytelling voice (male or female per story, consistent per series), slow and emotional, never preachy",
+    "lang": "hi-IN",
+    "speed": 0.9
+  },
+  "introSting": {
+    "durationSec": 1.5,
+    "description": "Diya/lamp glow or sunrise gradient, book page turns, 'Ek Kahani Roz' in serif",
+    "sfxCue": "soft sparkle + page whoosh (assets/sfx/sparkle.wav, whoosh.wav)"
+  },
+  "outro": {
+    "durationSec": 2.5,
+    "description": "Seekh line on warm card + 'Kal phir, ek nayi kahani.'",
+    "cta": "Roz ek kahani sunne ke liye follow karo"
+  },
+  "watermark": {
+    "text": "EK KAHANI ROZ",
+    "position": "bottom-right",
+    "opacity": 0.45
+  },
+  "thumbnailFormula": {
+    "layout": "One emotional symbolic object/scene (diya, seed, old key, empty chair), warm light, headline as a question",
+    "textRule": "Max 4 words, emotional question ('Usne haar kyun nahi maani?')",
+    "colors": "Warm cream #FFF7E6, maroon-brown #7C2D12, amber #F59E0B",
+    "variants": [
+      "A: Symbolic object close-up + question",
+      "B: Silhouette figure (no face) against sunrise + seekh word",
+      "C: Two-panel before/after of the same object"
+    ]
+  },
+  "titleFormula": [
+    {
+      "pattern": "{topic} — ek chhoti si kahani, badi seekh 🌅",
+      "example": "Bujha diya — ek chhoti si kahani, badi seekh 🌅"
+    },
+    {
+      "pattern": "Usne haar kyun nahi maani? | {topic}",
+      "example": "Usne haar kyun nahi maani? | Beej wali kahani"
+    },
+    {
+      "pattern": "{number} second ki kahani jo din bana degi",
+      "example": "50 second ki kahani jo din bana degi"
+    }
+  ],
+  "descriptionTemplate": "{hook}\n\n{title}\nYe ek mool (original) kahani hai, khaas Ek Kahani Roz ke liye likhi gayi.\n\n🌅 Roz raat ek kahani, ek seekh.\n🤖 AI-assisted visuals par jahan zaroori ho YouTube AI disclosure ON rakha gaya hai.\n\nKahani achhi lagi to kisi apne ko bhej do. Subscribe: {channelName}\n\n{hashtags}",
+  "hashtagSet": [
+    "#EkKahaniRoz",
+    "#HindiKahani",
+    "#MotivationalStory",
+    "#Seekh",
+    "#Shorts",
+    "#Kahani",
+    "#Hausla"
+  ],
+  "pinnedCommentStyle": {
+    "style": "Ask for the viewer's own one-line seekh / who they will forward it to",
+    "template": "Is kahani ki seekh ek line mein likho 👇 Sabse dil ko chhune wali pin hogi.",
+    "example": "Tumhari zindagi ka 'bujha diya' kya hai? 👇"
+  },
+  "postingCadence": {
+    "launch": "3-4 Shorts/week, evening/night IST slot",
+    "steadyState": "Daily once script bank of 20 original stories is ready",
+    "longForm": "Weekly Sunday 5-min story (fresh script, not a re-upload)"
+  },
+  "doNotDo": [
+    "Original script, original voiceover and original edit on every video — no reused-content uploads",
+    "Turn ON YouTube's AI disclosure / altered-content label whenever AI generated or materially altered visuals, voice or scenes",
+    "CC0 or properly licensed assets only; log every asset + licence in the project license log before upload",
+    "Never repost the same video (or a near-identical cut) across channels — each channel gets its own script, voice and edit",
+    "Fact-check every claim against at least one credible source; no invented viral facts, fake quotes or fake news framing",
+    "No copyrighted music, film/TV clips, book text or other creators' footage without a licence",
+    "No misleading thumbnail/title that the video does not actually deliver (clickbait that lies = retention + policy risk)",
+    "Jaggu approves every upload pack before anything is uploaded; manual upload first, no auto-upload",
+    "Original stories only — no retelling of copyrighted books/films/known viral stories as our own",
+    "No religious preaching, caste/community stereotyping or political moralising",
+    "No fake 'true story' claims for invented stories"
+  ],
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "platform": "YouTube Shorts (primary)"
+  },
+  "policy": {
+    "originalContentOnly": true,
+    "aiDisclosureRequiredWhenApplicable": true,
+    "assets": "CC0/licensed only",
+    "crossChannelRepost": false,
+    "approvalGate": "Jaggu approves before upload"
+  }
+}

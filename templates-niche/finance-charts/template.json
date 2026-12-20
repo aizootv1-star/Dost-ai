@@ -1,0 +1,65 @@
+{
+  "niche": "finance-charts",
+  "description": "Finance / stock / paisa: animated Chart.js line/bar, green-red, big numbers.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.05) saturate(1.08) brightness(0.98)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Hind-Bold",
+    "size": 42,
+    "color": "#FFFFFF",
+    "bg": "rgba(4,20,12,0.75)",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#4ADE80",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "ArchivoBlack-Regular",
+    "size": 70,
+    "color": "#4ADE80",
+    "case": "upper",
+    "align": "left",
+    "effect": "counter count-up"
+  },
+  "fonts": [
+    "ArchivoBlack-Regular",
+    "Hind-Bold",
+    "Poppins-SemiBold"
+  ],
+  "fontFiles": [
+    "assets/fonts/ArchivoBlack-Regular.ttf",
+    "assets/fonts/Hind-Bold.ttf",
+    "assets/fonts/Poppins-SemiBold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "corporate pulse, muted",
+    "sfx": [
+      "tick",
+      "ding",
+      "cash-pop",
+      "riser"
+    ],
+    "duck_db": -13
+  },
+  "transition": "chart-wipe / slide-up 0.3s",
+  "palette": [
+    "#04140C",
+    "#4ADE80",
+    "#F87171",
+    "#FACC15"
+  ],
+  "sceneRecipe": [
+    "0-2s shocking number count-up",
+    "Chart builds line-by-line (Chart.js, assets/js)",
+    "Compare: galat vs sahi decision split",
+    "Disclaimer strip + summary number"
+  ]
+}

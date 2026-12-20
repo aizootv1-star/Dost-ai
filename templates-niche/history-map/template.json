@@ -1,0 +1,62 @@
+{
+  "niche": "history-map",
+  "description": "History + animated map (Leaflet/D3): routes draw-on, dates, parchment grade.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "sepia(0.45) contrast(1.05) saturate(0.75) brightness(0.96)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "TiroDevanagariHindi-Regular",
+    "size": 44,
+    "color": "#2B1D0E",
+    "bg": "rgba(240,226,192,0.92)",
+    "position": "bottom",
+    "animation": "fade-line",
+    "highlight": "#9A3412",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "TiroDevanagariHindi-Regular",
+    "size": 68,
+    "color": "#2B1D0E",
+    "case": "title",
+    "align": "center",
+    "effect": "ink fade + date stamp"
+  },
+  "fonts": [
+    "TiroDevanagariHindi-Regular",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/TiroDevanagariHindi-Regular.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "tanpura/drone + soft tabla pulse (own synth)",
+    "sfx": [
+      "paper-whoosh",
+      "thud",
+      "bell-ding"
+    ],
+    "duck_db": -12
+  },
+  "transition": "map-pan / ink dissolve 0.5s",
+  "palette": [
+    "#F0E2C0",
+    "#2B1D0E",
+    "#9A3412",
+    "#365314"
+  ],
+  "sceneRecipe": [
+    "0-2s map zoom to place + date stamp",
+    "Route line draws (Leaflet polyline / D3 path)",
+    "Event cards pin onto map",
+    "'Aaj wahan kya hai' present-day reveal"
+  ]
+}

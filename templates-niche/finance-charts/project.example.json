@@ -1,0 +1,84 @@
+{
+  "title": "₹500 Mahina = ₹1 Crore? SIP Ka Sach",
+  "niche": "finance-charts",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "₹500 SE ₹1 CRORE?",
+      "sub": "30 saal ka compounding",
+      "label": "SIP",
+      "stat": "+12% CAGR",
+      "stamp": "SACH?",
+      "zoom": 1.05
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Chart builds line-by-line (Chart.js, assets/js)",
+      "label": "SIP",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Compare: galat vs sahi decision split",
+      "label": "",
+      "stat": "+12% CAGR",
+      "stamp": "SACH?",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "Disclaimer strip + summary number",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "Roz ke ₹17 se crorepati? Maths jhooth nahi bolta."
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "30 saal ka compounding"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "tick"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "niche": "before-after",
+  "description": "Before/after transformation: split-screen wipe, slider reveal, proof numbers.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.06) saturate(1.1) brightness(1.02)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Poppins-SemiBold",
+    "size": 42,
+    "color": "#FFFFFF",
+    "bg": "rgba(0,0,0,0.6)",
+    "position": "bottom",
+    "animation": "slide-up",
+    "highlight": "#34D399",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "ArchivoBlack-Regular",
+    "size": 72,
+    "color": "#FFFFFF",
+    "case": "upper",
+    "align": "center",
+    "effect": "split wipe labels BEFORE/AFTER"
+  },
+  "fonts": [
+    "ArchivoBlack-Regular",
+    "Poppins-SemiBold",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/ArchivoBlack-Regular.ttf",
+    "assets/fonts/Poppins-SemiBold.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "build-up then drop at reveal",
+    "sfx": [
+      "riser",
+      "splash",
+      "sparkle",
+      "thud"
+    ],
+    "duck_db": -10
+  },
+  "transition": "vertical slider wipe 0.8s (reveal)",
+  "palette": [
+    "#111827",
+    "#34D399",
+    "#F87171",
+    "#FFFFFF"
+  ],
+  "sceneRecipe": [
+    "0-2s AFTER tease 0.5s, phir BEFORE",
+    "Process fast-forward scenes",
+    "Slider reveal slow, music drop",
+    "Result numbers + 'kitne din lage'"
+  ]
+}

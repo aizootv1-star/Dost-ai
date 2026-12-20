@@ -1,0 +1,142 @@
+{
+  "slug": "02-cinematic-concept",
+  "channelName": {
+    "options": [
+      "Agar Aisa Hota",
+      "Kalpana Live",
+      "Dusri Duniya"
+    ],
+    "recommended": "Agar Aisa Hota",
+    "why": "The name IS the hook — every title starts from it, instantly understood in Hindi, endlessly extensible."
+  },
+  "handleOptions": [
+    "@AgarAisaHota",
+    "@AgarAisaHotaTo",
+    "@KalpanaLiveHindi"
+  ],
+  "niche": "Cinematic AI concept Shorts — photorealistic 'what if' worlds (transport, cities, weather, space), minimal faces",
+  "audience": "Hindi viewers 16-35 who love AI concept / what-if / futuristic visuals; high share and rewatch behaviour",
+  "language": {
+    "voiceover": "Hindi, cinematic and sparse (visuals lead)",
+    "captions": "Roman Hinglish, minimal",
+    "titles": "Hinglish 'Agar...' question"
+  },
+  "colors": {
+    "primary": "#0B1D2A",
+    "accent": "#F59E0B",
+    "background": "#071018",
+    "text": "#F8FAFC"
+  },
+  "fonts": {
+    "display": "Archivo Black",
+    "body": "Poppins",
+    "caption": "Poppins"
+  },
+  "captionStyle": {
+    "position": "bottom",
+    "highlightColor": "#F59E0B",
+    "wordsPerChunk": 4,
+    "case": "sentence",
+    "background": "rgba(7,16,24,0.55)",
+    "textColor": "#F8FAFC",
+    "notes": "Thin cinematic caption, letter-spaced; never covers the hero visual. Silence beats get no caption."
+  },
+  "headlineStyle": {
+    "font": "Archivo Black",
+    "case": "uppercase",
+    "treatment": "Wide letter-spaced cinematic title, amber rule line under it, slow fade/scale-in like a film trailer",
+    "alignment": "center"
+  },
+  "colorGrade": "contrast(1.18) saturate(1.15) hue-rotate(-6deg) brightness(0.98)",
+  "voice": {
+    "description": "Deep, calm male trailer-style narrator, slow pauses, wonder not hype",
+    "lang": "hi-IN",
+    "speed": 0.92
+  },
+  "introSting": {
+    "durationSec": 1.5,
+    "description": "Black frame, distant rumble/wind, amber line draws across, 'AGAR AISA HOTA TO?' fades in",
+    "sfxCue": "riser + deep whoosh (assets/sfx/riser.wav, whoosh.wav)"
+  },
+  "outro": {
+    "durationSec": 2,
+    "description": "Visual freezes, amber line, 'Kal ek aur duniya.'",
+    "cta": "Kal ek aur duniya — follow kar lo"
+  },
+  "watermark": {
+    "text": "AGAR AISA HOTA",
+    "position": "bottom-right",
+    "opacity": 0.4
+  },
+  "thumbnailFormula": {
+    "layout": "Full-bleed cinematic still, one impossible element huge in frame, tiny human/vehicle for scale, headline bottom-left",
+    "textRule": "Max 4 words, always a question or impossible claim ('TRAIN SE TRAIN?')",
+    "colors": "Deep teal-navy #0B1D2A, amber #F59E0B, white text",
+    "variants": [
+      "A: Impossible wide shot + question text",
+      "B: Split real vs imagined world, amber dividing line",
+      "C: Extreme close-up of the impossible detail + scale figure"
+    ]
+  },
+  "titleFormula": [
+    {
+      "pattern": "Agar {topic} sach mein hota to? 🚆",
+      "example": "Agar train se train transfer hota to? 🚆"
+    },
+    {
+      "pattern": "{topic} — ek aisi duniya jo hai hi nahi",
+      "example": "Solar highway — ek aisi duniya jo hai hi nahi"
+    },
+    {
+      "pattern": "Socho: {topic} 😳",
+      "example": "Socho: poora sheher paani par tairta ho 😳"
+    }
+  ],
+  "descriptionTemplate": "{hook}\n\n{title}\nYe ek kalpanik (AI-assisted) concept video hai — asal duniya mein aisa nahi hota. Maksad: sochna, hairan hona, aur 'agar' ki duniya ghumna.\n\n🤖 AI-generated/assisted visuals par YouTube AI disclosure ON rakha gaya hai jahan zaroori ho.\n\nRoz ek nayi duniya: {channelName}\n\n{hashtags}",
+  "hashtagSet": [
+    "#AgarAisaHota",
+    "#WhatIf",
+    "#AIConcept",
+    "#Cinematic",
+    "#Shorts",
+    "#FutureWorld",
+    "#HindiShorts"
+  ],
+  "pinnedCommentStyle": {
+    "style": "Ask viewers to vote on the next world / finish the what-if",
+    "template": "Agli duniya kaunsi ho? 👇 A ya B — sabse zyada votes wali kal banegi.",
+    "example": "Agli duniya: udne wali bus ya paani wala sheher? 👇"
+  },
+  "postingCadence": {
+    "launch": "3-4 Shorts/week (visual quality takes longer; never rush a weak render)",
+    "steadyState": "Alternate days with documentary channel until engine is fast, then daily",
+    "longForm": "Monthly 'best worlds' compilation only with fresh edit/commentary"
+  },
+  "doNotDo": [
+    "Original script, original voiceover and original edit on every video — no reused-content uploads",
+    "Turn ON YouTube's AI disclosure / altered-content label whenever AI generated or materially altered visuals, voice or scenes",
+    "CC0 or properly licensed assets only; log every asset + licence in the project license log before upload",
+    "Never repost the same video (or a near-identical cut) across channels — each channel gets its own script, voice and edit",
+    "Fact-check every claim against at least one credible source; no invented viral facts, fake quotes or fake news framing",
+    "No copyrighted music, film/TV clips, book text or other creators' footage without a licence",
+    "No misleading thumbnail/title that the video does not actually deliver (clickbait that lies = retention + policy risk)",
+    "Jaggu approves every upload pack before anything is uploaded; manual upload first, no auto-upload",
+    "Minimal faces: no photorealistic identifiable people, no celebrity/public-figure likeness, no deepfake-style content",
+    "Never present a concept as real news/footage — label imagination clearly in title/description",
+    "No dangerous stunt presented as doable in real life"
+  ],
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "platform": "YouTube Shorts (primary)"
+  },
+  "policy": {
+    "originalContentOnly": true,
+    "aiDisclosureRequiredWhenApplicable": true,
+    "assets": "CC0/licensed only",
+    "crossChannelRepost": false,
+    "approvalGate": "Jaggu approves before upload"
+  }
+}

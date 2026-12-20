@@ -1,0 +1,65 @@
+{
+  "niche": "tech-explainer",
+  "description": "Clean tech explainer: diagrams, UI mockups, numbered steps, crisp sans.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.03) saturate(1.02) brightness(1.03)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Poppins-SemiBold",
+    "size": 42,
+    "color": "#0F172A",
+    "bg": "#E0F2FE",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#0284C7",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "Poppins-Bold",
+    "size": 64,
+    "color": "#0F172A",
+    "case": "title",
+    "align": "left",
+    "effect": "underline draw-on"
+  },
+  "fonts": [
+    "Poppins-Bold",
+    "Poppins-SemiBold",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/Poppins-Bold.ttf",
+    "assets/fonts/Poppins-SemiBold.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "lofi tech / soft synth arpeggio",
+    "sfx": [
+      "pop",
+      "click",
+      "ding",
+      "whoosh"
+    ],
+    "duck_db": -14
+  },
+  "transition": "slide-left 0.3s / morph",
+  "palette": [
+    "#F8FAFC",
+    "#0F172A",
+    "#0284C7",
+    "#22C55E"
+  ],
+  "sceneRecipe": [
+    "0-2s problem hook with big number",
+    "Step scenes 1-2-3, one diagram each",
+    "'Lekin rukho' twist / common galti",
+    "Summary card + follow CTA"
+  ]
+}

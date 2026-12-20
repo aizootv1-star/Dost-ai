@@ -1,0 +1,141 @@
+{
+  "slug": "01-hindi-facts",
+  "channelName": {
+    "options": [
+      "Sach File",
+      "Tathya File Hindi",
+      "Asli Kahani Facts"
+    ],
+    "recommended": "Sach File",
+    "why": "Short, searchable, stamp/file metaphor matches the scrapbook case-file look; works for nature, science and India facts alike."
+  },
+  "handleOptions": [
+    "@SachFileHindi",
+    "@SachFileShorts",
+    "@TathyaFileHindi"
+  ],
+  "niche": "Hindi facts / documentary scrapbook Shorts (nature, science, India) — 30-60s case-file explainers",
+  "audience": "Hindi/Hinglish viewers 18-44 who watch facts Shorts on mobile; curious, share-with-family behaviour",
+  "language": {
+    "voiceover": "Hindi (Hinglish words where natural)",
+    "captions": "Roman Hinglish, word-highlight",
+    "titles": "Hinglish + Hindi keyword"
+  },
+  "colors": {
+    "primary": "#14532D",
+    "accent": "#C62828",
+    "background": "#F3E9D2",
+    "text": "#1C1917"
+  },
+  "fonts": {
+    "display": "Anton",
+    "body": "Hind",
+    "caption": "Hind"
+  },
+  "captionStyle": {
+    "position": "bottom",
+    "highlightColor": "#C62828",
+    "wordsPerChunk": 3,
+    "case": "sentence",
+    "background": "rgba(243,233,210,0.92)",
+    "textColor": "#1C1917",
+    "notes": "Paper-tag caption bar; active word turns stamp-red and scales up slightly."
+  },
+  "headlineStyle": {
+    "font": "Anton",
+    "case": "uppercase",
+    "treatment": "Typewriter case-file headline on torn-paper strip, red rubber-stamp keyword (SACH / KHATRA / HAIRAN) rotated -4deg",
+    "alignment": "left"
+  },
+  "colorGrade": "contrast(1.08) saturate(1.12) sepia(0.18) brightness(1.02)",
+  "voice": {
+    "description": "Warm male documentary narrator, confident and curious, slight smile in voice; never shouty",
+    "lang": "hi-IN",
+    "speed": 1.0
+  },
+  "introSting": {
+    "durationSec": 1.2,
+    "description": "Case file slaps on desk, red SACH FILE stamp thuds in, paper texture",
+    "sfxCue": "thud + paper whoosh (assets/sfx/thud.wav, whoosh.wav)"
+  },
+  "outro": {
+    "durationSec": 2,
+    "description": "Stamp: 'Kal ek aur sach.' + subscribe arrow drawn in red ink",
+    "cta": "Kal ek aur sach — follow kar lo"
+  },
+  "watermark": {
+    "text": "SACH FILE",
+    "position": "top-right",
+    "opacity": 0.55
+  },
+  "thumbnailFormula": {
+    "layout": "Left 60%: one dramatic subject cut-out on cream paper; right 40%: 2-3 word Anton headline + red stamp circle. Big subject, no clutter.",
+    "textRule": "Max 3 words, one number or shock word (e.g. 'YE PED ZEHAR?'), readable at 10% size",
+    "colors": "Cream paper #F3E9D2, deep green #14532D, stamp red #C62828",
+    "variants": [
+      "A: Subject close-up + red stamp question",
+      "B: Before/after or map split with big number",
+      "C: Subject + magnifying-glass circle on the surprising detail"
+    ]
+  },
+  "titleFormula": [
+    {
+      "pattern": "{topic} ka sach jo koi nahi batata 😲",
+      "example": "Lantana ka sach jo koi nahi batata 😲"
+    },
+    {
+      "pattern": "Ye {subject} itna khatarnak kyun hai?",
+      "example": "Ye machli itni khatarnak kyun hai?"
+    },
+    {
+      "pattern": "{number} second mein samjho: {topic}",
+      "example": "40 second mein samjho: Eucalyptus ped"
+    }
+  ],
+  "descriptionTemplate": "{hook}\n\n{title} — Sach File par roz ek fact-checked kahani, Hindi mein, 60 second ke andar.\n\n📌 Sources aur license details project file mein rakhe gaye hain.\n🤖 Is video mein AI-assisted visuals/editing ka istemal ho sakta hai — jahan zaroori ho, YouTube AI disclosure ON rakha gaya hai.\n\nAgle sach ke liye subscribe karo: {channelName}\n\n{hashtags}",
+  "hashtagSet": [
+    "#SachFile",
+    "#HindiFacts",
+    "#FactsInHindi",
+    "#Documentary",
+    "#Shorts",
+    "#IndiaFacts",
+    "#ScienceFacts"
+  ],
+  "pinnedCommentStyle": {
+    "style": "One genuine question that invites a guess/opinion, answered by us within 24h",
+    "template": "Tumhe pehle se pata tha ye sach? 👇 Apna guess comment karo — sabse sahi jawab ko pin karenge.",
+    "example": "Tumhe pata tha ye ped paani pee jata hai? 👇"
+  },
+  "postingCadence": {
+    "launch": "1 Short/day, same time daily (evening IST), documentary channel first",
+    "steadyState": "1/day on this channel; do not sacrifice fact-check for volume",
+    "longForm": "1 compilation/long video per week once 20+ Shorts exist"
+  },
+  "doNotDo": [
+    "Original script, original voiceover and original edit on every video — no reused-content uploads",
+    "Turn ON YouTube's AI disclosure / altered-content label whenever AI generated or materially altered visuals, voice or scenes",
+    "CC0 or properly licensed assets only; log every asset + licence in the project license log before upload",
+    "Never repost the same video (or a near-identical cut) across channels — each channel gets its own script, voice and edit",
+    "Fact-check every claim against at least one credible source; no invented viral facts, fake quotes or fake news framing",
+    "No copyrighted music, film/TV clips, book text or other creators' footage without a licence",
+    "No misleading thumbnail/title that the video does not actually deliver (clickbait that lies = retention + policy risk)",
+    "Jaggu approves every upload pack before anything is uploaded; manual upload first, no auto-upload",
+    "No horror/ghost framing for real animals/plants",
+    "No medical or health claims without a cited credible source"
+  ],
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "platform": "YouTube Shorts (primary)"
+  },
+  "policy": {
+    "originalContentOnly": true,
+    "aiDisclosureRequiredWhenApplicable": true,
+    "assets": "CC0/licensed only",
+    "crossChannelRepost": false,
+    "approvalGate": "Jaggu approves before upload"
+  }
+}

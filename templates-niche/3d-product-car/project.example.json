@@ -1,0 +1,84 @@
+{
+  "title": "Ye SUV 5 Second Mein 100 Pakadti Hai!",
+  "niche": "3d-product-car",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "0-100: 5.2 SEC",
+      "sub": "Twin-turbo V8",
+      "label": "SPEC",
+      "stat": "510 HP",
+      "stamp": "NEW",
+      "zoom": 1.0
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Orbit + spec chips pop (power, 0-100, price)",
+      "label": "SPEC",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Detail close-ups: wheel, light, interior",
+      "label": "",
+      "stat": "510 HP",
+      "stamp": "NEW",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "Final wide + price stamp + CTA",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "5 second mein 100 — ye gaadi rukna jaanti hi nahi!"
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "Twin-turbo V8"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "engine-rev"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

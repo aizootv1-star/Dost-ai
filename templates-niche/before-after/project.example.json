@@ -1,0 +1,84 @@
+{
+  "title": "30 Din Mein Ganda Talab Saaf — Before After",
+  "niche": "before-after",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "BEFORE → AFTER",
+      "sub": "30 din, ek talab",
+      "label": "TRANSFORM",
+      "stat": "-80% kachra",
+      "stamp": "30 DAYS",
+      "zoom": 1.03
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Process fast-forward scenes",
+      "label": "TRANSFORM",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Slider reveal slow, music drop",
+      "label": "",
+      "stat": "-80% kachra",
+      "stamp": "30 DAYS",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "Result numbers + 'kitne din lage'",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "Ye wahi talab hai? 30 din pehle koi paas nahi jaata tha."
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "30 din, ek talab"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "riser"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

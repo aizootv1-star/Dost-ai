@@ -1,0 +1,62 @@
+{
+  "niche": "news-style",
+  "description": "News-style bulletin: ticker, breaking banner, lower-third, urgent but clean.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.08) saturate(1.0) brightness(1.0)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Hind-Bold",
+    "size": 40,
+    "color": "#FFFFFF",
+    "bg": "rgba(127,29,29,0.92)",
+    "position": "bottom-above-ticker",
+    "animation": "slide-up line",
+    "highlight": "#FDE047",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "ArchivoBlack-Regular",
+    "size": 62,
+    "color": "#FFFFFF",
+    "case": "upper",
+    "align": "left",
+    "effect": "breaking banner slide-in"
+  },
+  "fonts": [
+    "ArchivoBlack-Regular",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/ArchivoBlack-Regular.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "news sting + low urgent pulse",
+    "sfx": [
+      "sting",
+      "whoosh",
+      "tick"
+    ],
+    "duck_db": -11
+  },
+  "transition": "hard cut + banner wipe 0.2s",
+  "palette": [
+    "#7F1D1D",
+    "#FFFFFF",
+    "#FDE047",
+    "#111827"
+  ],
+  "sceneRecipe": [
+    "0-2s BREAKING banner + headline",
+    "Facts scene: 3 bullet lower-thirds",
+    "Map/stat full-screen",
+    "'Aage kya' + ticker loop"
+  ]
+}

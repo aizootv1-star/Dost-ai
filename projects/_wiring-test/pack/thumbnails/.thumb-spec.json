@@ -1,0 +1,14 @@
+{
+  "headline": "PAANI KE BINA?!",
+  "sub": "",
+  "stamp": "SACH?",
+  "title": "Wiring test — machli",
+  "accent": "#FFC53D",
+  "bgImage": "/home/hatch/workspace/studio/projects/_wiring-test/assets/scene1.webp",
+  "fonts": {
+    "display": "/home/hatch/workspace/studio/assets/fonts/ArchivoBlack-Regular.ttf",
+    "anton": "/home/hatch/workspace/studio/assets/fonts/Anton-Regular.ttf",
+    "hindi": "/home/hatch/workspace/studio/assets/fonts/Hind-Bold.ttf"
+  },
+  "outDir": "/home/hatch/workspace/studio/projects/_wiring-test/pack/thumbnails"
+}

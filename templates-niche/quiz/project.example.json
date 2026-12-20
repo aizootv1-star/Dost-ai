@@ -1,0 +1,84 @@
+{
+  "title": "99% Log Galat Jawab Dete Hain — GK Quiz",
+  "niche": "quiz",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "Sawal: Bharat Ka Sabse Lamba Pul?",
+      "sub": "A) Bandra-Worli  B) Bhupen Hazarika  C) Howrah",
+      "label": "QUIZ",
+      "stat": "3 sec",
+      "stamp": "?",
+      "zoom": 1.02
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Options A/B/C/D cards pop",
+      "label": "QUIZ",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "3-2-1 timer ring + tick SFX",
+      "label": "",
+      "stat": "3 sec",
+      "stamp": "?",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "Answer green flash + explanation 1 line",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "99% log galat jawab dete hain — tum kitne tez ho?"
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "A) Bandra-Worli  B) Bhupen Hazarika  C) Howrah"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "tick"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

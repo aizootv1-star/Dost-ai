@@ -1,0 +1,84 @@
+{
+  "title": "Chalti Train Se Dusri Train Mein Transfer — AI Concept",
+  "niche": "cinematic-ai-concept",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "IMPOSSIBLE TRANSFER",
+      "sub": "",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.06
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Build: 3 escalating shots, camera push-in",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "Climax hold 1s longer than comfortable",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "End card: one line + channel name",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "Bina ruke ek train se dusri train mein — kya ye mumkin hai?"
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "IMPOSSIBLE TRANSFER"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "wind"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

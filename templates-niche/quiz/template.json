@@ -1,0 +1,63 @@
+{
+  "niche": "quiz",
+  "description": "Quiz / GK / paheli: question card, 3-2-1 timer, answer reveal, comment bait.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.05) saturate(1.15) brightness(1.03)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Hind-Bold",
+    "size": 44,
+    "color": "#1E3A8A",
+    "bg": "#DBEAFE",
+    "position": "bottom",
+    "animation": "word-highlight",
+    "highlight": "#DC2626",
+    "stroke": "none"
+  },
+  "headlineStyle": {
+    "font": "Poppins-Bold",
+    "size": 64,
+    "color": "#1E3A8A",
+    "case": "title",
+    "align": "center",
+    "effect": "question card pop + timer ring"
+  },
+  "fonts": [
+    "Poppins-Bold",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/Poppins-Bold.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "quiz clock pulse",
+    "sfx": [
+      "tick",
+      "ding",
+      "buzz",
+      "sparkle"
+    ],
+    "duck_db": -9
+  },
+  "transition": "card flip 0.3s",
+  "palette": [
+    "#DBEAFE",
+    "#1E3A8A",
+    "#DC2626",
+    "#16A34A"
+  ],
+  "sceneRecipe": [
+    "0-2s sawal + '99% galat jawab dete hain'",
+    "Options A/B/C/D cards pop",
+    "3-2-1 timer ring + tick SFX",
+    "Answer green flash + explanation 1 line"
+  ]
+}

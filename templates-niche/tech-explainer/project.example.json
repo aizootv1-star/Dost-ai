@@ -1,0 +1,84 @@
+{
+  "title": "Phone Slow Kyun Hota Hai? 3 Asli Wajah",
+  "niche": "tech-explainer",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 35,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7,
+      "image": "assets/scene1.jpg",
+      "headline": "Phone Slow Kyun?",
+      "sub": "Wajah #1: Cache nahi hai",
+      "label": "STEP 1/3",
+      "stat": "RAM 92% full",
+      "stamp": "MYTH",
+      "zoom": 1.08
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "image": "assets/scene2.jpg",
+      "headline": "Agla hissa",
+      "sub": "Step scenes 1-2-3, one diagram each",
+      "label": "STEP 1/3",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.08
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "image": "assets/scene3.jpg",
+      "headline": "Twist",
+      "sub": "'Lekin rukho' twist / common galti",
+      "label": "",
+      "stat": "RAM 92% full",
+      "stamp": "MYTH",
+      "zoom": 1.12
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "image": "assets/scene4.jpg",
+      "headline": "Aakhri baat",
+      "sub": "Summary card + follow CTA",
+      "label": "",
+      "stat": "",
+      "stamp": "",
+      "zoom": 1.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "text": "Cache clear karna sabse badi galti hai — asli wajah ye hai."
+    },
+    {
+      "start": 3.5,
+      "end": 7,
+      "text": "Wajah #1: Cache nahi hai"
+    }
+  ],
+  "audio": {
+    "voice": "audio/voice.wav",
+    "bgm": "audio/bgm.wav",
+    "sfx": [
+      {
+        "t": 0.1,
+        "type": "pop"
+      },
+      {
+        "t": 7,
+        "type": "whoosh"
+      },
+      {
+        "t": 28,
+        "type": "ding"
+      }
+    ]
+  }
+}

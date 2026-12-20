@@ -1,0 +1,5 @@
+node_modules/
+projects/*/out.mp4
+projects/*/out.silent.mp4
+projects/*/qc/frames/
+**/*.silent.mp4

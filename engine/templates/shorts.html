@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>Studio Composition</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { background:#000; overflow:hidden; }
+  body { font-family:"Noto Sans","Noto Sans Devanagari","DejaVu Sans",Arial,sans-serif; }
+  #stage {
+    position:relative; overflow:hidden; background:#05070c; color:#fff;
+    transform-origin:0 0;
+  }
+  /* ---------- scenes ---------- */
+  .scene { position:absolute; inset:0; visibility:hidden; opacity:0; }
+  .scene-media { position:absolute; inset:-4%; will-change:transform; }
+  .scene-media img {
+    width:100%; height:100%; object-fit:cover; display:block;
+    /* consistent house color grade */
+    filter:contrast(1.09) saturate(1.18) sepia(0.14) brightness(0.97);
+  }
+  .scene-media canvas, .scene-media .three-slot { width:100%; height:100%; display:block; }
+  .grad-bottom {
+    position:absolute; left:0; right:0; bottom:0; height:58%;
+    background:linear-gradient(to top, rgba(0,0,0,.92) 0%, rgba(0,0,0,.62) 38%, rgba(0,0,0,0) 100%);
+    pointer-events:none;
+  }
+  .grad-top {
+    position:absolute; left:0; right:0; top:0; height:24%;
+    background:linear-gradient(to bottom, rgba(0,0,0,.72), rgba(0,0,0,0));
+    pointer-events:none;
+  }
+  /* ---------- top banner + HUD ---------- */
+  #banner {
+    position:absolute; top:0; left:0; right:0; height:66px; z-index:40;
+    display:flex; align-items:center; gap:14px; padding:0 26px;
+    background:linear-gradient(90deg, rgba(8,10,16,.92), rgba(8,10,16,.55) 70%, rgba(8,10,16,0));
+    border-bottom:3px solid #e63329;
+  }
+  #banner .dot { width:16px; height:16px; border-radius:50%; background:#e63329; box-shadow:0 0 14px #e63329; flex:none; }
+  #banner .title {
+    font-size:27px; font-weight:900; letter-spacing:2.5px; text-transform:uppercase;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  }
+  #hud {
+    opacity:0;
+    position:absolute; top:84px; right:24px; z-index:40; text-align:right;
+    font-family:"DejaVu Sans Mono",monospace; font-size:21px; letter-spacing:2px;
+    color:rgba(255,255,255,.88); text-shadow:0 2px 8px rgba(0,0,0,.8); line-height:1.5;
+  }
+  #hud .rec { color:#ff5147; font-weight:700; }
+  /* ---------- label with leader line ---------- */
+  .label-wrap { position:absolute; top:170px; left:34px; z-index:30; opacity:0; }
+  .label-chip {
+    display:inline-block; background:#ffd23f; color:#111; font-weight:900;
+    font-size:25px; letter-spacing:1.6px; text-transform:uppercase;
+    padding:9px 16px 8px; border-radius:6px; box-shadow:0 6px 22px rgba(0,0,0,.45);
+  }
+  .leader { position:relative; width:190px; height:86px; margin-left:26px; }
+  .leader .line {
+    position:absolute; left:0; top:0; width:190px; height:3px; background:#ffd23f;
+    transform-origin:0 50%;
+    box-shadow:0 2px 8px rgba(0,0,0,.6);
+  }
+  .leader .tip {
+    position:absolute; left:168px; top:70px; width:15px; height:15px; border-radius:50%;
+    border:3px solid #ffd23f; background:rgba(0,0,0,.35); opacity:0;
+  }
+  /* ---------- headline / sub / stat ---------- */
+  .copy { position:absolute; left:38px; right:38px; bottom:300px; z-index:30; }
+  .headline {
+    font-size:80px; line-height:1.02; font-weight:900; text-transform:uppercase;
+    letter-spacing:.5px; text-shadow:0 4px 0 rgba(0,0,0,.55), 0 10px 34px rgba(0,0,0,.75);
+    opacity:0; will-change:transform,filter,opacity;
+  }
+  .headline .accent { color:#ffd23f; }
+  .sub {
+    margin-top:16px; font-size:31px; font-weight:600; line-height:1.3; color:#f2f4f8;
+    text-shadow:0 3px 14px rgba(0,0,0,.85); opacity:0;
+  }
+  .stat-wrap {
+    position:absolute; right:36px; top:330px; z-index:30; text-align:center; opacity:0;
+    padding:20px 26px 14px; background:rgba(5,8,14,.58);
+    border:2px solid rgba(255,210,63,.85); border-radius:10px;
+    box-shadow:0 12px 34px rgba(0,0,0,.5);
+  }
+  .stat-num {
+    font-size:88px; font-weight:900; line-height:1; color:#ffd23f;
+    font-variant-numeric:tabular-nums; text-shadow:0 5px 22px rgba(0,0,0,.7);
+  }
+  .stat-cap { margin-top:8px; font-size:20px; font-weight:800; letter-spacing:3px; text-transform:uppercase; color:#fff; }
+  /* ---------- stamp ---------- */
+  .stamp {
+    position:absolute; left:50%; top:44%; z-index:35; opacity:0;
+    transform:translate(-50%,-50%) rotate(-11deg);
+    border:7px solid #e63329; border-radius:12px; color:#ff3b30;
+    font-size:64px; font-weight:900; letter-spacing:3px; text-transform:uppercase;
+    padding:12px 34px 8px; white-space:nowrap;
+    background:rgba(20,0,0,.18); text-shadow:0 3px 0 rgba(0,0,0,.35);
+    box-shadow:inset 0 0 0 2px rgba(255,59,48,.5), 0 14px 40px rgba(0,0,0,.45);
+    mix-blend-mode:normal; will-change:transform,opacity;
+  }
+  /* ---------- captions ---------- */
+  #captions {
+    position:absolute; left:30px; right:30px; bottom:104px; z-index:45;
+    display:flex; justify-content:center; pointer-events:none;
+  }
+  .caption {
+    display:none; max-width:100%; text-align:center;
+    background:rgba(0,0,0,.66); border-radius:14px; padding:14px 20px 12px;
+    font-size:40px; font-weight:800; line-height:1.32;
+  }
+  .caption .w { color:#fff; padding:1px 7px; border-radius:8px; display:inline-block; }
+  .caption .w.done { color:rgba(255,255,255,.62); }
+  .caption .w.now  { color:#111; background:#ffd23f; transform:scale(1.1); }
+  /* ---------- overlays ---------- */
+  #vignette {
+    position:absolute; inset:0; z-index:50; pointer-events:none;
+    background:radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,.52) 100%);
+  }
+  #grain {
+    position:absolute; inset:-60px; z-index:51; pointer-events:none; opacity:.09;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  #flash { position:absolute; inset:0; z-index:52; background:#fff; opacity:0; pointer-events:none; }
+  #progress { position:absolute; left:0; bottom:0; height:8px; width:100%; z-index:55; background:rgba(255,255,255,.16); }
+  #progress-fill { height:100%; width:0%; background:#e63329; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="scenes"></div>
+  <div id="banner"><div class="dot"></div><div class="title" id="banner-title"></div></div>
+  <div id="hud"><div><span class="rec">&#9679; REC</span> <span id="hud-tc">00:00:00</span></div><div id="hud-scene"></div></div>
+  <div id="captions"></div>
+  <div id="vignette"></div>
+  <div id="grain"></div>
+  <div id="flash"></div>
+  <div id="progress"><div id="progress-fill"></div></div>
+</div>
+
+<script src="%%GSAP_SRC%%"></script>
+<script>
+"use strict";
+const PROJECT = %%PROJECT_JSON%%;
+const SCALE = %%SCALE%%;
+const W = PROJECT.width || 720, H = PROJECT.height || 1280;
+const DUR = PROJECT.duration || 10;
+const stage = document.getElementById("stage");
+stage.style.width = W + "px";
+stage.style.height = H + "px";
+stage.style.transform = "scale(" + SCALE + ")";
+document.getElementById("banner-title").textContent = PROJECT.title || "";
+
+const el = (tag, cls, parent, text) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  if (parent) parent.appendChild(n);
+  return n;
+};
+
+const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out", immediateRender: false } });
+const scenesRoot = document.getElementById("scenes");
+const statEls = [];   // {node, start, raw, prefix, suffix, target, decimals}
+const sceneMeta = [];
+
+(PROJECT.scenes || []).forEach((s, i) => {
+  const start = s.start ?? 0, end = s.end ?? DUR, len = Math.max(0.1, end - start);
+  sceneMeta.push({ start, end });
+  const scene = el("div", "scene", scenesRoot);
+  const media = el("div", "scene-media", scene);
+  if (s.image) {
+    const img = el("img", null, media);
+    img.src = s.image; img.alt = "";
+  } else {
+    // Three.js / canvas slot: a future 3D scene mounts its <canvas> here and
+    // exposes window.__threeSeek(t) — the renderer already seeks frame-by-frame.
+    el("div", "three-slot", media).dataset.sceneIndex = String(i);
+  }
+  el("div", "grad-top", scene);
+  el("div", "grad-bottom", scene);
+
+  // visibility window
+  tl.set(scene, { autoAlpha: 1 }, start);
+  if (end < DUR) tl.set(scene, { autoAlpha: 0 }, end);
+
+  // Ken Burns camera move
+  const zoom = s.zoom || "in";
+  const kb = {
+    "in":        [{ scale: 1.07, x: 0 },   { scale: 1.24, x: 0 }],
+    "out":       [{ scale: 1.26, x: 0 },   { scale: 1.08, x: 0 }],
+    "pan-left":  [{ scale: 1.18, x: 42 },  { scale: 1.18, x: -42 }],
+    "pan-right": [{ scale: 1.18, x: -42 }, { scale: 1.18, x: 42 }],
+  }[zoom] || [{ scale: 1.07 }, { scale: 1.24 }];
+  tl.fromTo(media, kb[0], { ...kb[1], duration: len, ease: "none" }, start);
+
+  // transition into this scene: alternate zoom-punch / whoosh-cut
+  if (i > 0) {
+    if (i % 2 === 1) { // zoom-punch
+      tl.fromTo(media, { scale: (kb[0].scale || 1.1) * 1.16 },
+        { scale: kb[0].scale || 1.1, duration: 0.34, ease: "power4.out", overwrite: false }, start);
+    } else { // whoosh-cut: lateral whip
+      tl.fromTo(media, { x: (kb[0].x || 0) + 90 },
+        { x: kb[0].x || 0, duration: 0.3, ease: "power4.out", overwrite: false }, start);
+    }
+    tl.fromTo("#flash", { opacity: 0.5 }, { opacity: 0, duration: 0.26, ease: "power2.out" }, start);
+  }
+
+  // label chip + leader line
+  if (s.label) {
+    const wrap = el("div", "label-wrap", scene);
+    el("span", "label-chip", wrap, s.label);
+    const leader = el("div", "leader", wrap);
+    const line = el("div", "line", leader);
+    const tip = el("div", "tip", leader);
+    tl.fromTo(wrap, { autoAlpha: 0, x: -46 }, { autoAlpha: 1, x: 0, duration: 0.4 }, start + 0.25);
+    gsap.set(line, { rotation: 24, scaleX: 0, transformOrigin: "0 50%" });
+    tl.to(line, { scaleX: 1, duration: 0.45, ease: "power2.inOut" }, start + 0.45);
+    tl.fromTo(tip, { autoAlpha: 0, scale: 0.4 }, { autoAlpha: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)" }, start + 0.85);
+  }
+
+  // headline slam (scale + blur) + sub
+  const copy = el("div", "copy", scene);
+  if (s.headline) {
+    const h = el("div", "headline", copy);
+    const words = String(s.headline).trim().split(/\s+/);
+    words.forEach((w, wi) => {
+      const span = el("span", wi === words.length - 1 && words.length > 1 ? "accent" : null, h, w);
+      if (wi < words.length - 1) h.appendChild(document.createTextNode(" "));
+    });
+    tl.fromTo(h,
+      { autoAlpha: 0, scale: 2.15, y: 54, filter: "blur(18px)" },
+      { autoAlpha: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.46, ease: "power4.out" },
+      start + 0.14);
+    // micro settle shake right after impact
+    tl.to(h, { x: -5, duration: 0.05 }, start + 0.6);
+    tl.to(h, { x: 4, duration: 0.05 }, start + 0.65);
+    tl.to(h, { x: 0, duration: 0.07 }, start + 0.7);
+  }
+  if (s.sub) {
+    const sub = el("div", "sub", copy, s.sub);
+    tl.fromTo(sub, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.45 }, start + 0.55);
+  }
+
+  // HUD stat counter (number counts up in __seek; frame slams in via GSAP)
+  if (s.stat) {
+    const wrap = el("div", "stat-wrap", scene);
+    const num = el("div", "stat-num", wrap, s.stat);
+    el("div", "stat-cap", wrap, s.statLabel || "FACT");
+    tl.fromTo(wrap, { autoAlpha: 0, x: 70, scale: 0.85 },
+      { autoAlpha: 1, x: 0, scale: 1, duration: 0.42, ease: "back.out(1.8)" }, start + 0.35);
+    const m = String(s.stat).match(/^([^0-9-]*)(-?[0-9][0-9,]*\.?[0-9]*)(.*)$/);
+    if (m) {
+      const raw = m[2].replace(/,/g, "");
+      statEls.push({
+        node: num, start: start + 0.35, prefix: m[1], suffix: m[3],
+        target: parseFloat(raw), decimals: (raw.split(".")[1] || "").length,
+        grouped: m[2].includes(","),
+      });
+    }
+  }
+
+  // red rotated stamp slam
+  if (s.stamp) {
+    const stamp = el("div", "stamp", scene, s.stamp);
+    const at = start + Math.min(1.5, len * 0.52);
+    tl.fromTo(stamp,
+      { autoAlpha: 0, scale: 3.1, rotation: -24, xPercent: -50, yPercent: -50 },
+      { autoAlpha: 1, scale: 1, rotation: -11, xPercent: -50, yPercent: -50, duration: 0.32, ease: "power4.in" }, at);
+    tl.to(stamp, { scale: 1.05, duration: 0.09, ease: "power2.out" }, at + 0.32);
+    tl.to(stamp, { scale: 1, duration: 0.12 }, at + 0.41);
+    tl.fromTo("#flash", { opacity: 0.28 }, { opacity: 0, duration: 0.2 }, at + 0.3);
+  }
+});
+
+// banner + HUD entrance
+tl.fromTo("#banner", { y: -70 }, { y: 0, duration: 0.5, ease: "power4.out" }, 0);
+tl.fromTo("#hud", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.4 }, 0.3);
+// pad timeline to full duration so seek(t) is valid to the last frame
+tl.to({}, { duration: 0.01 }, Math.max(0, DUR - 0.01));
+
+/* ---------- captions: word-by-word, current word highlighted ---------- */
+const capRoot = document.getElementById("captions");
+const captions = (PROJECT.captions || []).map((c) => {
+  const box = el("div", "caption", capRoot);
+  const words = String(c.text || "").trim().split(/\s+/).filter(Boolean);
+  const spans = words.map((w, i) => {
+    const sp = el("span", "w", box, w);
+    if (i < words.length - 1) box.appendChild(document.createTextNode(" "));
+    return sp;
+  });
+  // length-weighted proportional timing inside the caption window
+  const weights = words.map((w) => Math.max(2, w.length));
+  const total = weights.reduce((a, b) => a + b, 0) || 1;
+  const bounds = []; let acc = 0;
+  weights.forEach((w) => { bounds.push(acc / total); acc += w; });
+  return { start: c.start ?? 0, end: c.end ?? DUR, box, spans, bounds };
+});
+
+const hudTc = document.getElementById("hud-tc");
+const hudScene = document.getElementById("hud-scene");
+const grain = document.getElementById("grain");
+const progressFill = document.getElementById("progress-fill");
+const pad = (n) => String(n).padStart(2, "0");
+
+// Deterministic seek: the ONLY clock. No CSS animations, no rAF, no Date.now.
+window.__seek = function (t) {
+  t = Math.min(Math.max(t, 0), DUR);
+  tl.seek(t, false);
+
+  // captions
+  for (const c of captions) {
+    const active = t >= c.start && t < c.end;
+    c.box.style.display = active ? "block" : "none";
+    if (!active) continue;
+    const p = (t - c.start) / Math.max(0.01, c.end - c.start);
+    let cur = 0;
+    c.bounds.forEach((b, i) => { if (p >= b) cur = i; });
+    c.spans.forEach((sp, i) => {
+      sp.className = "w" + (i === cur ? " now" : i < cur ? " done" : "");
+    });
+  }
+
+  // stat counters (eased count-up over 1.2s from slam-in)
+  for (const st of statEls) {
+    const p = Math.min(1, Math.max(0, (t - st.start) / 1.2));
+    const eased = 1 - Math.pow(1 - p, 3);
+    let v = (st.target * eased).toFixed(st.decimals);
+    if (st.grouped) v = Number(v).toLocaleString("en-IN");
+    st.node.textContent = st.prefix + v + st.suffix;
+  }
+
+  // HUD timecode + scene counter + progress
+  const fr = Math.floor((t % 1) * (PROJECT.fps || 30));
+  hudTc.textContent = pad(Math.floor(t / 60)) + ":" + pad(Math.floor(t % 60)) + ":" + pad(fr);
+  const si = sceneMeta.findIndex((s) => t >= s.start && t < s.end);
+  hudScene.textContent = si >= 0 ? "SCENE " + pad(si + 1) + "/" + pad(sceneMeta.length) : "";
+  progressFill.style.width = (DUR ? (t / DUR) * 100 : 0) + "%";
+
+  // film grain jitter — seeded by frame so re-renders are identical
+  const f = Math.round(t * (PROJECT.fps || 30));
+  const gx = ((f * 37) % 53) - 26, gy = ((f * 61) % 47) - 23;
+  grain.style.transform = "translate(" + gx + "px," + gy + "px)";
+
+  // future Three.js scenes hook in here
+  if (typeof window.__threeSeek === "function") window.__threeSeek(t);
+};
+
+window.__duration = DUR;
+window.__seek(0);
+window.__ready = Promise.all([
+  document.fonts ? document.fonts.ready : Promise.resolve(),
+  ...[...document.images].map((img) =>
+    img.complete ? Promise.resolve() : new Promise((res) => { img.onload = res; img.onerror = res; })),
+]).then(() => { window.__seek(0); return true; });
+</script>
+</body>
+</html>

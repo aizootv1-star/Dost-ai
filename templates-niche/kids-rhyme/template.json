@@ -1,0 +1,64 @@
+{
+  "niche": "kids-rhyme",
+  "description": "Kids rhyme / ABCD / counting: bright, bouncy, huge rounded text, repeat-along.",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "colorGrade": {
+    "cssFilter": "contrast(1.02) saturate(1.35) brightness(1.08)",
+    "note": "Apply as CSS filter on scene image/video layer, or translate to FFmpeg eq/curves at final grade."
+  },
+  "captionStyle": {
+    "font": "Poppins-Bold",
+    "size": 56,
+    "color": "#7C2D12",
+    "bg": "#FEF08A",
+    "position": "bottom",
+    "animation": "bounce-word karaoke",
+    "highlight": "#DC2626",
+    "stroke": "3px #FFFFFF"
+  },
+  "headlineStyle": {
+    "font": "Poppins-Bold",
+    "size": 96,
+    "color": "#DC2626",
+    "case": "upper",
+    "align": "center",
+    "effect": "bounce scale 0.8->1.05->1"
+  },
+  "fonts": [
+    "Poppins-Bold",
+    "Hind-Bold"
+  ],
+  "fontFiles": [
+    "assets/fonts/Poppins-Bold.ttf",
+    "assets/fonts/Hind-Bold.ttf"
+  ],
+  "soundPalette": {
+    "bgm": "ukulele/xylophone loop, major key 110bpm",
+    "sfx": [
+      "pop",
+      "sparkle",
+      "ding",
+      "boing"
+    ],
+    "duck_db": -6
+  },
+  "transition": "bounce-cut / star wipe 0.25s",
+  "palette": [
+    "#FEF08A",
+    "#DC2626",
+    "#2563EB",
+    "#16A34A",
+    "#FFFFFF"
+  ],
+  "sceneRecipe": [
+    "0-2s character + rhyme title bounce",
+    "Har line: bada shabd + tasveer pop",
+    "Repeat chorus with karaoke highlight",
+    "Bye-bye wave + subscribe star"
+  ]
+}
